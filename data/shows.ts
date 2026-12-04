@@ -68,33 +68,6 @@ export const shows: Show[] = [
     note: "Unplugged set with Rob and Ty",
     promoTitle: "Exit Left Unplugged",
   },
-  {
-    id: "show-013",
-    date: "2026-12-05",
-    time: "8:00 PM – 10:00 PM",
-    venue: "The Holy Grail Pub",
-    city: "Plano",
-    state: "TX",
-    mapsUrl:
-      "https://maps.google.com/?q=8240+Preston+Rd+%23150+Plano+TX+75024",
-    isFeatured: true,
-    image: "/images/shows/unplugged-dec-5.jpg",
-    note: "Unplugged set with Rob and Ty",
-    promoTitle: "Exit Left Unplugged",
-  },
-  {
-    id: "show-015",
-    date: "2026-12-04",
-    time: "7:00 PM – 10:00 PM",
-    venue: "Guitars & Growlers",
-    city: "Flower Mound",
-    state: "TX",
-    mapsUrl:
-      "https://maps.google.com/?q=400+Flower+Mound+Rd+Suite+160+Flower+Mound+TX+75028",
-    isFeatured: true,
-    promoTitle: "Exit Left Live",
-    announce: true,
-  },
     {
     id: "show-011",
     date: "2026-10-24",
